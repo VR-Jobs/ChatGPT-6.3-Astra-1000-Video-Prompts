@@ -1,8 +1,8 @@
-# 1,000 video examples · Index
+# ChatGPT-6.3 Astra | 1,000 Video Projects & Bilingual Prompts · Index
 
 [![简体中文](chinese.svg)](INDEX.md)
 
-[Home](README.en.md)　·　Use Ctrl / ⌘ + F to find a title or creator, then open the title for the full entry.
+[Home](README.en.md) · [How to use the prompts](README.en.md#how-to) · Use Ctrl + F or ⌘ + F to find a title or creator, then open the project title.
 
 [01–100](#vol-1) · [101–200](#vol-2) · [201–300](#vol-3) · [301–400](#vol-4) · [401–500](#vol-5) · [501–600](#vol-6) · [601–700](#vol-7) · [701–800](#vol-8) · [801–900](#vol-9) · [901–1000](#vol-10)
 

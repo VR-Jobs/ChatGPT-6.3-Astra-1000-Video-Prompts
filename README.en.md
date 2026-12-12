@@ -1,10 +1,22 @@
-# ChatGPT-6.3 Astra · Video Gallery
+# ChatGPT-6.3 Astra | 1,000 Video Projects & Bilingual Prompts
 
 [![简体中文](chinese.svg)](README.md)
 
-**1,000 videos · 815 creators**　[Search all 1,000 examples ↗](INDEX.en.md)
+[Find a project](INDEX.en.md) · [Browse 10 volumes](#volumes) · [How to use the prompts](#how-to) · [Copy an example](#try-it)
 
-Open any cover to visit the original X post. Expand the prompt below it or switch languages above. Storyboards, timing and production settings are suggestions inspired by the cards, not the creators’ original prompts.
+Want to melt a gummy bear from the feet up, or build a 3D editor that lets you change the angle of a tree branch? Explore **1,000 video projects from 815 creators**. Each entry pairs its cover and original X post with a detailed Chinese reference prompt and an English version.
+
+**Start with three steps.**
+
+1. Search the [index](INDEX.en.md) for a title or creator. Open a title to reach the card. The cover and creator name take you to the original X post.
+2. Select **Expand reference prompt** below the cover. For video, start with Creative brief, Opening frame, Action and timing, and Framing. For a working project, see the [coding example](#build-it).
+3. Paste those sections into your tool. Change the subject, duration and aspect ratio. To try one now, [copy this six-second video prompt](#try-it).
+
+> These prompts are original interpretations of the titles and covers. The storyboards, timing, palettes and production settings are suggestions. Check each linked post for any prompts or methods the creator shared.
+
+<a name="volumes"></a>
+
+## Browse by volume
 
 | Volume | Range | Highlights |
 |:--|:--|:--|
@@ -18,6 +30,87 @@ Open any cover to visit the original X post. Expand the prompt below it or switc
 | 08 | [701–800](volumes/08.en.md#video-701) | [Morning Light at Yuanmingyuan](volumes/08.en.md#video-729) · [A Universe of 161,000 Particles](volumes/08.en.md#video-755) · [Three.js Pit Stop](volumes/08.en.md#video-791) |
 | 09 | [801–900](volumes/09.en.md#video-801) | [Great Pyramid](volumes/09.en.md#video-817) · [Seventy Trains on Five Lines](volumes/09.en.md#video-829) · [Reconstructing Dashuifa](volumes/09.en.md#video-856) |
 | 10 | [901–1000](volumes/10.en.md#video-901) | [Library of Alexandria](volumes/10.en.md#video-926) · [Pelican in Twelve Styles](volumes/10.en.md#video-936) · [One Sunset, Thirteen Worlds](volumes/10.en.md#video-986) |
+
+<a name="how-to"></a>
+
+## How to use the prompts
+
+<a name="try-it"></a>
+
+### Try a complete short prompt
+
+The reference storyboard for [project 101, Gummy Bear Melt](volumes/02.en.md#video-101) runs for 15 seconds in 4:5. This adaptation uses **six seconds, a vertical 9:16 frame and one locked camera**. Paste the entire block into a text-to-video tool. No image is required.
+
+```text
+Make a six-second vertical video in 9:16 with one locked macro shot.
+A translucent gummy bear stands in the middle of a white porcelain plate.
+Its ears are yellow, its body orange and its feet bright red.
+Soft light comes from the upper left. Show the whole bear with space below for syrup to spread.
+0–1 s: Hold the bear upright and still. Light shines through both ears.
+1–4 s: The red feet soften first. Syrup slowly pools on the plate as the body sinks.
+4–6 s: The bear settles into a seated pose. The ears bend outward last. Hold for the final half second.
+Keep one bear with consistent facial features. No cuts, captions or sudden disappearance.
+```
+
+**Changing the subject?** For strawberry ice cream, change “red feet” to “the bottom edge of the scoop” and “ears bend outward” to “the strawberry on top slowly tilts.” Keep the shot locked for the first test so you can judge the melting sequence.
+
+### Choose a workflow
+
+| Goal | What to have ready | What to take from the card |
+|:--|:--|:--|
+| Text to video | A subject, action, duration and aspect ratio | Start with one shot. Describe the opening image, action and ending. Refine lighting, material and sound on a second pass. |
+| Image to video | Your own image or one you have permission to use | Upload it as a reference or first frame. Specify what stays still, what moves first and whether the camera moves. |
+| A sequence of shots | Full prompt and target duration | Give the prompt to a writing assistant with the template below. Generate one shot at a time, preserving character design and light direction. |
+| Code or a 3D project | A coding assistant and a target runtime | Start with Production and Technique or Specific checks. Specify deliverables, controls and acceptance tests. |
+
+**When using an image**, check whether the tool uses it as an exact first frame or as a guide to style and composition. Continue from the pose in a first frame. For a style reference, describe the opening pose separately. An X link alone may not give the tool access to the video. Match any duration and aspect ratio settings to your prompt. If the tool does not support sound, save the audio notes for editing.
+
+### Turn a full prompt into a shot list
+
+Expand a card and copy everything from Creative brief through the final review section. Replace the bracketed parts below, then paste the card text after the template.
+
+```text
+Adapt the reference prompt below into a [12-second, vertical 9:16] storyboard.
+Change the subject to [the blue ceramic bird in my uploaded image].
+Keep [a locked camera and soft side light]. Remove actions, props and timings tied to the old subject.
+Write [3] shots with one main action each. Their durations must add up to the target duration.
+List the design, setting and lighting that stay constant throughout the sequence.
+For each shot give the opening frame, action, camera direction and ending frame in chronological order.
+Then write a standalone video prompt for each shot and explain how consecutive frames connect.
+```
+
+Frame counts belong to a specific version. Six seconds at 24 fps gives 144 frames. If your tool accepts seconds only, use time ranges like the example above and remove the old frame counts. To connect shots, try the previous shot’s last frame as the next image reference and check subject placement before continuing.
+
+<a name="build-it"></a>
+
+### Ask for a working project
+
+For [project 66, Procedural Tree Editor](#video-66), send the following to an assistant that can write and run code. Add the composition and material notes from the card when you are ready to refine the visuals.
+
+```text
+Build a Three.js tree editor for desktop browsers. Deliver source files, dependencies and startup commands.
+Show a tree in the center, with sliders for branch angle and canopy density on the right.
+Support orbit and zoom. Fix the random seed.
+Move the angle from 25° to 45° and back. Keep the trunk in place and restore the initial tree shape.
+Support undo after a density change. Export JSON and restore the seed and both slider values on reload.
+Get the controls working before refining bark and leaves.
+Run these checks and report what passed and what remains unverified.
+```
+
+### Revise the first result
+
+| Problem | Try adding this instruction |
+|:--|:--|
+| The subject drifts or changes color | Keep one bear with the same face and yellow, orange and red palette. Only the feet and ears may deform on cue. |
+| The key action goes by too fast | Extend the melt through second five, remove the camera push and reserve the final second for settling. |
+| Two shots do not match | Start in the previous ending pose. Keep the subject centered and the main light above left. |
+| You received a video of an editor but cannot interact with it | Deliver a runnable source project with steps to test the sliders, undo and reload. |
+
+Change one thing per pass and keep the previous version for comparison. If the collection helps, give it a **Star** ⭐
+
+[Browse all volumes](#volumes) · [Open the index](INDEX.en.md) · [Start with project 1](#video-1)
+
+---
 
 **Volume 1**　·　[101–200 →](volumes/02.en.md)
 
