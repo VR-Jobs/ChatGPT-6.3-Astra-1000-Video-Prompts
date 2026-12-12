@@ -2,9 +2,30 @@
 
 [![简体中文](chinese.svg)](README.md)
 
+**1,000 videos · 815 creators**　[Search all 1,000 examples ↗](INDEX.en.md)
+
+Open any cover to visit the original X post. Expand the prompt below it or switch languages above. Storyboards, timing and production settings are suggestions inspired by the cards, not the creators’ original prompts.
+
+| Volume | Range | Highlights |
+|:--|:--|:--|
+| 01 | [01–100](README.en.md#video-1) | [Sutro Baths Rebuilt in Blender](README.en.md#video-1) · [A Pelican Cycles Through Space](README.en.md#video-32) · [74 Sleds on a Snowy Mountain · Three.js](README.en.md#video-98) |
+| 02 | [101–200](volumes/02.en.md#video-101) | [Gummy Bear Melt](volumes/02.en.md#video-101) · [Ink Dragon](volumes/02.en.md#video-116) · [Kinetic Sand Simulation](volumes/02.en.md#video-162) |
+| 03 | [201–300](volumes/03.en.md#video-201) | [Three.js Sky Castle](volumes/03.en.md#video-212) · [3D Cyclist](volumes/03.en.md#video-230) · [Alpine Train Window](volumes/03.en.md#video-291) |
+| 04 | [301–400](volumes/04.en.md#video-301) | [Black Hole Engine](volumes/04.en.md#video-305) · [Whale in a Scatterplot](volumes/04.en.md#video-361) · [Red-Black Trees](volumes/04.en.md#video-393) |
+| 05 | [401–500](volumes/05.en.md#video-401) | [Song Dynasty Boat](volumes/05.en.md#video-402) · [Skateboard Hamster](volumes/05.en.md#video-407) · [Kowloon in Blender](volumes/05.en.md#video-471) |
+| 06 | [501–600](volumes/06.en.md#video-501) | [Water Park Inside an Orange](volumes/06.en.md#video-503) · [Black Hole Lensing](volumes/06.en.md#video-564) · [Webb Unfolds Five Silver Sails](volumes/06.en.md#video-578) |
+| 07 | [601–700](volumes/07.en.md#video-601) | [Flying Koi](volumes/07.en.md#video-618) · [Chongqing Rail in Blender](volumes/07.en.md#video-648) · [Musical Marble Run](volumes/07.en.md#video-667) |
+| 08 | [701–800](volumes/08.en.md#video-701) | [Morning Light at Yuanmingyuan](volumes/08.en.md#video-729) · [A Universe of 161,000 Particles](volumes/08.en.md#video-755) · [Three.js Pit Stop](volumes/08.en.md#video-791) |
+| 09 | [801–900](volumes/09.en.md#video-801) | [Great Pyramid](volumes/09.en.md#video-817) · [Seventy Trains on Five Lines](volumes/09.en.md#video-829) · [Reconstructing Dashuifa](volumes/09.en.md#video-856) |
+| 10 | [901–1000](volumes/10.en.md#video-901) | [Library of Alexandria](volumes/10.en.md#video-926) · [Pelican in Twelve Styles](volumes/10.en.md#video-936) · [One Sunset, Thirteen Worlds](volumes/10.en.md#video-986) |
+
+**Volume 1**　·　[101–200 →](volumes/02.en.md)
+
 [01 – 20](#set-1)　·　[21 – 40](#set-21)　·　[41 – 60](#set-41)　·　[61 – 80](#set-61)　·　[81 – 100](#set-81)
 
 <a name="set-1"></a>
+
+<a name="video-1"></a>
 
 ## 01 · Sutro Baths Rebuilt in Blender
 
@@ -39,6 +60,8 @@ This Blender reconstruction of the Sutro Baths puts the viewpoint just above the
 
 </details>
 
+<a name="video-2"></a>
+
 ## 02 · A Clockwork World · Concept Film
 
 A monumental clockwork structure fills the frame. A radial dial dominates the front, fine markings cover the side, and heavy columns anchor the corners. Strips of light pick out the layers of metalwork.
@@ -71,6 +94,8 @@ A monumental clockwork structure fills the frame. A radial dial dominates the fr
 **Ending**　Move from action into aftermath. The pointer settles on the next mark and the smaller gears coast to rest. Bring back amber strips recessed in the housing as an orientation cue. Hold briefly so the viewer can reconstruct what happened. For a loop design a natural return path and check velocity and direction across the join.
 
 </details>
+
+<a name="video-3"></a>
 
 ## 03 · London’s Crystal Palace in Blender
 
@@ -105,6 +130,8 @@ The Crystal Palace is seen from its gardens in this Blender reconstruction. Foun
 
 </details>
 
+<a name="video-4"></a>
+
 ## 04 · A Car in Close-Up
 
 A tight crop puts the headlights, grille and wheel arch of a blue car in one frame. Curved reflections trace the contours of the hood, while the round lamps stand out against the dark surroundings.
@@ -137,6 +164,8 @@ A tight crop puts the headlights, grille and wheel arch of a blue car in one fra
 **Ending**　Show the consequence clearly. The reflection leaves the arch and a glint remains in the lens. Reduce secondary movement to one relevant detail and check orientation against the original view of the gap over the front tire. Compose the last frame as a standalone preview and never cut halfway through an action.
 
 </details>
+
+<a name="video-5"></a>
 
 ## 05 · Slopwater · Into the Deep
 
@@ -171,6 +200,8 @@ A glowing jellyfish floats above a dark reef in Slopwater. The turquoise mesh of
 
 </details>
 
+<a name="video-6"></a>
+
 ## 06 · Along the River During Qingming Festival
 
 This interpretation of Along the River During the Qingming Festival brings the waterfront close. A wooden boat sits beside a low bridge, with houses beyond the bank. Planks, reflections and tufts of grass give the scene a human scale.
@@ -203,6 +234,8 @@ This interpretation of Along the River During the Qingming Festival brings the w
 **Ending**　Move from action into aftermath. The stern clears the shadow as a porter emerges from behind a willow. Bring back rippling light beneath the arch as an orientation cue. Hold briefly so the viewer can reconstruct what happened. For a loop design a natural return path and check velocity and direction across the join.
 
 </details>
+
+<a name="video-7"></a>
 
 ## 07 · Coastline GT · McLaren P1
 
@@ -237,6 +270,8 @@ Coastline GT presents the McLaren P1 on a seaside car selection screen. A pink s
 
 </details>
 
+<a name="video-8"></a>
+
 ## 08 · 64 KiB of ARM Assembly
 
 This ARM assembly animation fits into 64 KiB. Rows of black curves rise and dip like mountain ridges against an off-white sky. A red sun and a single red contour separate the overlapping hills.
@@ -269,6 +304,8 @@ This ARM assembly animation fits into 64 KiB. Rows of black curves rise and dip 
 **Ending**　The red line returns to its starting phase for a seamless loop. Align start and end phases and compare positions and velocities three frames either side of the seam. Run three cycles with no repeated frame or jump in speed. Retain the point where the red curve crosses a peak as a reference for the next change.
 
 </details>
+
+<a name="video-9"></a>
 
 ## 09 · Neon Highway · Three.js
 
@@ -303,6 +340,8 @@ The camera follows a rider along an elevated Three.js track between towers. Blue
 
 </details>
 
+<a name="video-10"></a>
+
 ## 10 · Dark Fantasy RPG · Three.js
 
 In this Three.js fantasy RPG, a cloaked figure faces a towering castle. Braziers light the steps and amber windows glow high above. A patch of blue light draws the eye along the route to the entrance.
@@ -335,6 +374,8 @@ In this Three.js fantasy RPG, a cloaked figure faces a towering castle. Braziers
 **Ending**　Show the consequence clearly. Dawn leaks through the gap as the traveler stops at the threshold. Reduce secondary movement to one relevant detail and check orientation against the original view of the rose window over the castle gate. Compose the last frame as a standalone preview and never cut halfway through an action.
 
 </details>
+
+<a name="video-11"></a>
 
 ## 11 · Industrial Outpost · FPS Demo
 
@@ -369,6 +410,8 @@ An industrial outpost rises from the water in this first-person demo. Gantries, 
 
 </details>
 
+<a name="video-12"></a>
+
 ## 12 · The Cat and the Water Glass
 
 A gray cat and a glass at the edge of a table set up a small domestic drama. The close-up catches reflections in the cat’s eyes, forward-pointing whiskers and pricked ears. Its next move is left to the imagination.
@@ -401,6 +444,8 @@ A gray cat and a glass at the edge of a table set up a small domestic drama. The
 **Ending**　End on this image. The glass steadies and the cat looks away to yawn. Echo the initial view of a gray cat’s forward whiskers while preserving the consequences of the action. Hold the framing once motion resolves and leave time to read the result. Keep edges clean without added slogans or end logos.
 
 </details>
+
+<a name="video-13"></a>
 
 ## 13 · Little Wing · Guitar Annotations
 
@@ -435,6 +480,8 @@ Little Wing pairs performance footage with a guitar guide. One side shows the pl
 
 </details>
 
+<a name="video-14"></a>
+
 ## 14 · Stormbound City · Zombie Survival
 
 In this survival game, zombies approach between cars on a rain-soaked street. A burning vehicle lights the wet pavement. The distant clock tower, hotel sign and wave counter give the player a sense of place and urgency.
@@ -467,6 +514,8 @@ In this survival game, zombies approach between cars on a rain-soaked street. A 
 **Ending**　End on this image. Glass doors close while shadows linger at the corner. Echo the initial view of a hotel sign reflected in a puddle while preserving the consequences of the action. Hold the framing once motion resolves and leave time to read the result. Keep edges clean without added slogans or end logos.
 
 </details>
+
+<a name="video-15"></a>
 
 ## 15 · Open City · Blender and Three.js
 
@@ -501,6 +550,8 @@ This city built with Blender and Three.js is explored on foot. Cars and pedestri
 
 </details>
 
+<a name="video-16"></a>
+
 ## 16 · Paris Métro · Live Simulation
 
 A live simulation of the Paris Métro focuses on a familiar station detail. White tiles curve up toward a round clock hanging over the platform. Looking up at the time puts the viewer in the position of a waiting passenger.
@@ -533,6 +584,8 @@ A live simulation of the Paris Métro focuses on a familiar station detail. Whit
 **Ending**　Move from action into aftermath. The hand crosses twelve and the doors open as the next countdown begins. Bring back window reflections on white tiles as an orientation cue. Hold briefly so the viewer can reconstruct what happened. For a loop design a natural return path and check velocity and direction across the join.
 
 </details>
+
+<a name="video-17"></a>
 
 ## 17 · A Voxel World in One Prompt
 
@@ -567,6 +620,8 @@ A single prompt produced this voxel world. A river winds past a red-roofed cotta
 
 </details>
 
+<a name="video-18"></a>
+
 ## 18 · Piano Score in Motion
 
 A moving staff spans the bottom of a dimly lit hall, with the piece and performer credited above. Closely spaced runs give way to more open passages, making the phrasing visible as the score moves with the performance.
@@ -600,6 +655,8 @@ A moving staff spans the bottom of a dimly lit hall, with the piece and performe
 
 </details>
 
+<a name="video-19"></a>
+
 ## 19 · 181 Shots · A Music Video
 
 This music video brings together 181 shots. The cover singles out a quiet moment as a figure in a forest closes his eyes to play an ocarina. A short musical phrase appears beside him.
@@ -632,6 +689,8 @@ This music video brings together 181 shots. The cover singles out a quiet moment
 **Ending**　End on this image. Return to the ocarina in the last shot as the player releases the holes and exhales. Echo the initial view of an original forest musician’s ocarina while preserving the consequences of the action. Hold the framing once motion resolves and leave time to read the result. Keep edges clean without added slogans or end logos.
 
 </details>
+
+<a name="video-20"></a>
 
 ## 20 · Zhuangzi · Free and Easy Wandering
 
@@ -672,6 +731,8 @@ This 3D interpretation of Zhuangzi’s Free and Easy Wandering shows just one ey
 
 <a name="set-21"></a>
 
+<a name="video-21"></a>
+
 ## 21 · A Walk Through a New District
 
 A portrait view follows a raised walkway into a new district. Railings converge on a building with a row of upright supports. Clear sky above the roofline emphasizes the approach from a pedestrian’s height.
@@ -704,6 +765,8 @@ A portrait view follows a raised walkway into a new district. Railings converge 
 **Ending**　Show the consequence clearly. A bicycle passes under the bridge and the view returns to the entrance. Reduce secondary movement to one relevant detail and check orientation against the original view of columns at the district entrance. Compose the last frame as a standalone preview and never cut halfway through an action.
 
 </details>
+
+<a name="video-22"></a>
 
 ## 22 · Strata · From Quarks to Stars
 
@@ -738,6 +801,8 @@ Strata shifts scale from quarks to stars. Orange, blue and pink spheres of very 
 
 </details>
 
+<a name="video-23"></a>
+
 ## 23 · A Model Railway in the Garage
 
 A red model train rounds a bend through a miniature landscape in a garage. Poles line the rails, with pines and cottages behind them. The blurred windows of the real room reveal just how small the railway is.
@@ -770,6 +835,8 @@ A red model train rounds a bend through a miniature landscape in a garage. Poles
 **Ending**　End on this image. The last car enters a tunnel and focus moves to a toolbox by the garage window. Echo the initial view of the flange of a red locomotive wheel while preserving the consequences of the action. Hold the framing once motion resolves and leave time to read the result. Keep edges clean without added slogans or end logos.
 
 </details>
+
+<a name="video-24"></a>
 
 ## 24 · A Living Ocean Simulator
 
@@ -804,6 +871,8 @@ This ocean simulation puts the viewer beside a coral reef. Orange fish cluster a
 
 </details>
 
+<a name="video-25"></a>
+
 ## 25 · Breaking Glass · Code Animation
 
 A coded animation captures a glass facade breaking apart. Intact panes still reflect the sunset as fragments scatter from the center. The straight window grid makes the angle of each shard and the point of impact easy to see.
@@ -836,6 +905,8 @@ A coded animation captures a glass facade breaking apart. Intact panes still ref
 **Ending**　End on this image. Fragments land on a padded tray and reveal the sunset through the gap. Echo the initial view of a hairline crack in a glass facade while preserving the consequences of the action. Hold the framing once motion resolves and leave time to read the result. Keep edges clean without added slogans or end logos.
 
 </details>
+
+<a name="video-26"></a>
 
 ## 26 · Three.js · A Valley at Dusk
 
@@ -870,6 +941,8 @@ Dusk settles over a valley in Three.js. Nearby palms have faded into silhouettes
 
 </details>
 
+<a name="video-27"></a>
+
 ## 27 · A World in One HTML File
 
 A single HTML file holds this fantasy landscape. A cyclist in a red cape follows a lakeside path past sunflowers and electricity pylons. Beyond the windmills, a castle floats above the fields.
@@ -902,6 +975,8 @@ A single HTML file holds this fantasy landscape. A cyclist in a red cape follows
 **Ending**　Move from action into aftermath. Beyond the bend the full castle appears in the lake. Bring back gold rim light on sunflowers as an orientation cue. Hold briefly so the viewer can reconstruct what happened. For a loop design a natural return path and check velocity and direction across the join.
 
 </details>
+
+<a name="video-28"></a>
 
 ## 28 · A Virtual Film Camera
 
@@ -936,6 +1011,8 @@ A virtual film camera frames a gas station after rain. The shop sign reflects in
 
 </details>
 
+<a name="video-29"></a>
+
 ## 29 · An Editor for Digital Art
 
 A digital art editor displays a seaside portrait against a dark workspace. Fine strokes pick out windblown hair, clouds and sunlight on the water. Controls sit alongside the canvas, leaving the edges of the portrait visible.
@@ -968,6 +1045,8 @@ A digital art editor displays a seaside portrait against a dark workspace. Fine 
 **Ending**　Show the consequence clearly. Hide the guides and zoom out to show the strands against the sea. Reduce secondary movement to one relevant detail and check orientation against the original view of clouds above the ocean horizon. Compose the last frame as a standalone preview and never cut halfway through an action.
 
 </details>
+
+<a name="video-30"></a>
 
 ## 30 · Astra Introduces Itself
 
@@ -1002,6 +1081,8 @@ A lantern sets the mood for Astra’s introduction. A red sleeve and part of the
 
 </details>
 
+<a name="video-31"></a>
+
 ## 31 · Robotic Hands · Blender Comparison
 
 A Blender comparison places a reference hand beside the GPT-6.2 Astra and GPT-6.3 Astra results. All three hands are open, making it easy to compare finger proportions, casing shapes and exposed wiring around the joints.
@@ -1034,6 +1115,8 @@ A Blender comparison places a reference hand beside the GPT-6.2 Astra and GPT-6.
 **Ending**　End on this image. Hold all hands at the same angle and outline differences in joint positions. Echo the initial view of linkages inside clear fingertips while preserving the consequences of the action. Hold the framing once motion resolves and leave time to read the result. Keep edges clean without added slogans or end logos.
 
 </details>
+
+<a name="video-32"></a>
 
 ## 32 · A Pelican Cycles Through Space
 
@@ -1068,6 +1151,8 @@ A pelican in goggles and a red scarf cycles through space. Glowing trails run be
 
 </details>
 
+<a name="video-33"></a>
+
 ## 33 · Forest Drive · A Custom Renderer
 
 A custom renderer puts the viewer behind the windshield on a forest drive. Double yellow lines bend away beyond the dashboard. Low sunlight filters through the trees, laying alternating bands of light and shadow across the road.
@@ -1100,6 +1185,8 @@ A custom renderer puts the viewer behind the windshield on a forest drive. Doubl
 **Ending**　End on this image. The road straightens and a gap reveals the valley. Echo the initial view of the dashboard rim under the windshield while preserving the consequences of the action. Hold the framing once motion resolves and leave time to read the result. Keep edges clean without added slogans or end logos.
 
 </details>
+
+<a name="video-34"></a>
 
 ## 34 · From Reference Image to Three.js
 
@@ -1134,6 +1221,8 @@ A reference image becomes an interactive Three.js space. A purple galaxy, a gian
 
 </details>
 
+<a name="video-35"></a>
+
 ## 35 · Harbor Lights · A C++ Short
 
 This C++ short looks across a harbor at night. A lamp hangs from a nearby post, with towers and a Ferris wheel on the far shore. Reflections from a passing boat stretch across the water between them.
@@ -1166,6 +1255,8 @@ This C++ short looks across a harbor at night. A lamp hangs from a nearby post, 
 **Ending**　End on this image. The harbor settles after the vessel passes beneath the wheel in frame. Echo the initial view of an old lamp on a pier post while preserving the consequences of the action. Hold the framing once motion resolves and leave time to read the result. Keep edges clean without added slogans or end logos.
 
 </details>
+
+<a name="video-36"></a>
 
 ## 36 · A Spider Model in Motion
 
@@ -1200,6 +1291,8 @@ The mechanical spider reference sits beside a seven-stage Astra breakdown. Red l
 
 </details>
 
+<a name="video-37"></a>
+
 ## 37 · Erik Satie · Piano and Blender
 
 Erik Satie’s music meets Blender animation in this overhead view of a piano. The keyboard spans the frame below a row of exposed hammers. Watching the player’s fingers makes it easier to locate the notes as they sound.
@@ -1232,6 +1325,8 @@ Erik Satie’s music meets Blender animation in this overhead view of a piano. T
 **Ending**　End on this image. Release the pedal and hands as the final hammer settles. Echo the initial view of a finger approaching a white key while preserving the consequences of the action. Hold the framing once motion resolves and leave time to read the result. Keep edges clean without added slogans or end logos.
 
 </details>
+
+<a name="video-38"></a>
 
 ## 38 · A Pencil Says Hello
 
@@ -1266,6 +1361,8 @@ A pencil draws a greeting in extreme close-up. Paper fibers and a thin curved li
 
 </details>
 
+<a name="video-39"></a>
+
 ## 39 · Dance Moves as Stick Figures
 
 A cyan stick figure follows a dancer in live footage. Dots and lines mark the head and limbs while tables and bystanders remain visible behind them. The overlay makes it easy to compare the animated pose with the original movement.
@@ -1298,6 +1395,8 @@ A cyan stick figure follows a dancer in live footage. Dots and lines mark the he
 **Ending**　End on this image. Hide the dancer and repeat the final step with the stick figure alone. Echo the initial view of cyan markers on a dancer’s ankles while preserving the consequences of the action. Hold the framing once motion resolves and leave time to read the result. Keep edges clean without added slogans or end logos.
 
 </details>
+
+<a name="video-40"></a>
 
 ## 40 · Planet Earth in 4 KiB
 
@@ -1338,6 +1437,8 @@ This Earth animation fits into 4 KiB. A bright blue rim outlines the planet agai
 
 <a name="set-41"></a>
 
+<a name="video-41"></a>
+
 ## 41 · A City on the Water
 
 Red-and-white sails, bridges and cylindrical towers define this city on the water. A nearby boat partly obscures the harbor as the skyline rises beyond the bridge. Ripples break the reds and blues into small reflections.
@@ -1370,6 +1471,8 @@ Red-and-white sails, bridges and cylindrical towers define this city on the wate
 **Ending**　Show the consequence clearly. The boat clears the center to reveal the round harbor entrance. Reduce secondary movement to one relevant detail and check orientation against the original view of cylindrical harbor towers. Compose the last frame as a standalone preview and never cut halfway through an action.
 
 </details>
+
+<a name="video-42"></a>
 
 ## 42 · Pulling Back from a Sci-Fi City
 
@@ -1404,6 +1507,8 @@ A continuous pullback changes the scale of a futuristic city. The close view rev
 
 </details>
 
+<a name="video-43"></a>
+
 ## 43 · Three.js · Inside the Chip
 
 A Three.js close-up drops almost to circuit-board level. Gold borders surround iridescent chips whose surfaces are divided into fine grids. Repeated components recede behind them, revealing how far the foreground chip rises above the board.
@@ -1436,6 +1541,8 @@ A Three.js close-up drops almost to circuit-board level. Gold borders surround i
 **Ending**　End on this image. Rise overhead to see the small cells form a rectangle. Echo the initial view of rectangular cells on silicon while preserving the consequences of the action. Hold the framing once motion resolves and leave time to read the result. Keep edges clean without added slogans or end logos.
 
 </details>
+
+<a name="video-44"></a>
 
 ## 44 · Blender · From Wireframe to Desk
 
@@ -1470,6 +1577,8 @@ This Blender desk scene moves from wireframe to finished objects. White outlines
 
 </details>
 
+<a name="video-45"></a>
+
 ## 45 · A Pelican and a Corgi on the Road
 
 A pelican and a corgi set out on a coastal bike ride. The cover catches the pelican perched high on a bicycle, bill pointing forward. Sailboats, a lighthouse and a passing seabird establish the setting.
@@ -1502,6 +1611,8 @@ A pelican and a corgi set out on a coastal bike ride. The cover catches the peli
 **Ending**　End on this image. The bike stops by the lighthouse as the corgi rests its paws on the basket. Echo the initial view of corgi ears in a bicycle basket while preserving the consequences of the action. Hold the framing once motion resolves and leave time to read the result. Keep edges clean without added slogans or end logos.
 
 </details>
+
+<a name="video-46"></a>
 
 ## 46 · Mapbox · Driving to the Beat
 
@@ -1536,6 +1647,8 @@ A Mapbox city tour moves to a musical beat. On a curved monitor, a bridge reache
 
 </details>
 
+<a name="video-47"></a>
+
 ## 47 · Space Station Flythrough · Three.js
 
 A Three.js flythrough follows a space station corridor. Ceiling lights, wall panels and yellow rails converge toward a distant opening, with section numbers underfoot. A glimpse of green appears beyond the metal interior.
@@ -1568,6 +1681,8 @@ A Three.js flythrough follows a space station corridor. Ceiling lights, wall pan
 **Ending**　End on this image. Enter the greenhouse and tilt up to Earth beyond its clear dome. Echo the initial view of a code on the lower hatch rim while preserving the consequences of the action. Hold the framing once motion resolves and leave time to read the result. Keep edges clean without added slogans or end logos.
 
 </details>
+
+<a name="video-48"></a>
 
 ## 48 · Ten Seconds in a City of Light
 
@@ -1602,6 +1717,8 @@ A ten-second trip follows an elevated road through a city at night. Towers frame
 
 </details>
 
+<a name="video-49"></a>
+
 ## 49 · Painting a Street in Windows Paint
 
 A rainy London street takes shape in Microsoft Paint. A red double-decker passes a junction, with a clock tower beyond and long reflections on the road. The toolbar and palette remain visible above the painting.
@@ -1634,6 +1751,8 @@ A rainy London street takes shape in Microsoft Paint. A red double-decker passes
 **Ending**　Move from action into aftermath. Move the cursor off the canvas and leave the last color selected. Bring back red lights reflected on wet ground as an orientation cue. Hold briefly so the viewer can reconstruct what happened. For a loop design a natural return path and check velocity and direction across the join.
 
 </details>
+
+<a name="video-50"></a>
 
 ## 50 · Eclipse · A 3D Animation
 
@@ -1668,6 +1787,8 @@ A figure in red stands on a rocky coast in this 3D eclipse animation. A dark dis
 
 </details>
 
+<a name="video-51"></a>
+
 ## 51 · A Clay Christmas · Blender
 
 This Blender Christmas short has the look of clay stop motion. Two reindeer pull a sleigh full of presents above snow-covered roofs. Rounded antlers, a thick hat brim and soft mounds of snow give the scene a handmade quality.
@@ -1700,6 +1821,8 @@ This Blender Christmas short has the look of clay stop motion. Two reindeer pull
 **Ending**　End on this image. Santa adjusts a crooked hat as snow lands on his nose. Echo the initial view of fingerprints in the clay sleigh while preserving the consequences of the action. Hold the framing once motion resolves and leave time to read the result. Keep edges clean without added slogans or end logos.
 
 </details>
+
+<a name="video-52"></a>
 
 ## 52 · Grand Piano · A Musical Short
 
@@ -1734,6 +1857,8 @@ A grand piano stands alone on a circular stage with its lid raised. The elevated
 
 </details>
 
+<a name="video-53"></a>
+
 ## 53 · A Symphony for the Last Whale
 
 A symphony for the last whale unfolds beneath the surface. Fine points of light form the whale’s body and disperse near its tail. Sunbeams catch its curved back in a wide expanse of otherwise empty water.
@@ -1766,6 +1891,8 @@ A symphony for the last whale unfolds beneath the surface. Fine points of light 
 **Ending**　Show the consequence clearly. A solo cello remains as the whale dives and points of light fade. Reduce secondary movement to one relevant detail and check orientation against the original view of empty blue water. Compose the last frame as a standalone preview and never cut halfway through an action.
 
 </details>
+
+<a name="video-54"></a>
 
 ## 54 · Underwater Film · Three.js in JetBrains Air
 
@@ -1800,6 +1927,8 @@ The creator builds an underwater Three.js film in JetBrains Air. A project tree 
 
 </details>
 
+<a name="video-55"></a>
+
 ## 55 · Wings of Color · Three.js
 
 Dark wings spread through streams of color in Three.js. Yellow pours down from above, green and violet fill the sides, and orange flows below. Fine feather outlines stand out against the swirling fields of color.
@@ -1832,6 +1961,8 @@ Dark wings spread through streams of color in Three.js. Yellow pours down from a
 **Ending**　Move from action into aftermath. Hold the full span while the wake curls once on each side. Bring back green filaments at the tips as an orientation cue. Hold briefly so the viewer can reconstruct what happened. For a loop design a natural return path and check velocity and direction across the join.
 
 </details>
+
+<a name="video-56"></a>
 
 ## 56 · Higgsfield · City Streets
 
@@ -1866,6 +1997,8 @@ Higgsfield frames a bright pedestrian street at eye level. Orange trim runs alon
 
 </details>
 
+<a name="video-57"></a>
+
 ## 57 · A Bee Among Flowers · Three.js
 
 This Three.js demo takes the viewpoint down to bee height. An orange flower dominates the foreground, with a bee and distant red blooms at different depths of focus. Flight readouts and controls remain visible along the bottom.
@@ -1898,6 +2031,8 @@ This Three.js demo takes the viewpoint down to bee height. An orange flower domi
 **Ending**　Move from action into aftermath. The bee lifts away and the stem oscillates twice. Bring back translucent edges of orange petals as an orientation cue. Hold briefly so the viewer can reconstruct what happened. For a loop design a natural return path and check velocity and direction across the join.
 
 </details>
+
+<a name="video-58"></a>
 
 ## 58 · A Music Video with NereoMCP
 
@@ -1932,6 +2067,8 @@ This vertical music video was made with NereoMCP. A red-and-white goldfish cross
 
 </details>
 
+<a name="video-59"></a>
+
 ## 59 · A Virtual Aquarium and Fish Nursery
 
 This virtual aquarium focuses on raising young fish. A side view shows a fan-shaped tail, a spotted dorsal fin and translucent lower fins. The dark green water makes the outline of each fin easy to distinguish.
@@ -1964,6 +2101,8 @@ This virtual aquarium focuses on raising young fish. A side view shows a fan-sha
 **Ending**　End on this image. Compare three simulated outlines on the tank wall with matching markings. Echo the initial view of fine rays in a juvenile fish’s tail while preserving the consequences of the action. Hold the framing once motion resolves and leave time to read the result. Keep edges clean without added slogans or end logos.
 
 </details>
+
+<a name="video-60"></a>
 
 ## 60 · Blender · Breakfast Comes Alive
 
@@ -2004,6 +2143,8 @@ A slice of toast becomes a character in this Blender breakfast scene. Wearing da
 
 <a name="set-61"></a>
 
+<a name="video-61"></a>
+
 ## 61 · Stadium at Sunset · Blender
 
 An aerial Blender view shows a stadium at sunset. Golden beams fan around the oval roof, with diagonal supports extending down the facade. Pale pink city blocks make the outline of the arena stand out.
@@ -2036,6 +2177,8 @@ An aerial Blender view shows a stadium at sunset. Golden beams fan around the ov
 **Ending**　Show the consequence clearly. Settle over the roof opening as the ring of lights completes. Reduce secondary movement to one relevant detail and check orientation against the original view of pink buildings at sunset. Compose the last frame as a standalone preview and never cut halfway through an action.
 
 </details>
+
+<a name="video-62"></a>
 
 ## 62 · Higgsfield · The Hermit Crab
 
@@ -2070,6 +2213,8 @@ A Higgsfield character study brings the camera down to wet sand. A hermit crab�
 
 </details>
 
+<a name="video-63"></a>
+
 ## 63 · Beach Ride in 4,091 Bytes
 
 A 4,091-byte pixel animation follows a pelican cycling along the beach. Its red scarf matches the bike, whose wheels reflect in the wet sand. White flecks of surf, a setting sun and a palm silhouette complete the background.
@@ -2102,6 +2247,8 @@ A 4,091-byte pixel animation follows a pelican cycling along the beach. Its red 
 **Ending**　A palm hides the loop seam and restores the same pose. Align start and end phases and compare positions and velocities three frames either side of the seam. Run three cycles with no repeated frame or jump in speed. Retain pixel reflections below the wheels as a reference for the next change.
 
 </details>
+
+<a name="video-64"></a>
 
 ## 64 · A Boat in the Mist · Blender
 
@@ -2136,6 +2283,8 @@ A small boat enters a foggy passage between cliffs in Blender. The hull and mast
 
 </details>
 
+<a name="video-65"></a>
+
 ## 65 · The Center of the World
 
 The Center of the World isolates a city intersection from above. Rooftop vents, crosswalks and storefronts resemble a scale model, with a red train crossing the foreground. The district ends against a dark background.
@@ -2168,6 +2317,8 @@ The Center of the World isolates a city intersection from above. Rooftop vents, 
 **Ending**　End on this image. Traffic resumes as the last pedestrian reaches the curb. Echo the initial view of a fan on a miniature rooftop while preserving the consequences of the action. Hold the framing once motion resolves and leave time to read the result. Keep edges clean without added slogans or end logos.
 
 </details>
+
+<a name="video-66"></a>
 
 ## 66 · Procedural Tree Editor · Three.js
 
@@ -2202,6 +2353,8 @@ A procedural Three.js tree editor puts the tree between a preset list and a pane
 
 </details>
 
+<a name="video-67"></a>
+
 ## 67 · VERTICAL · Building a Tower
 
 VERTICAL cuts away the facade of a skyscraper so players can inspect several floors at once. Rooms vary from level to level, with greenery on the roof. Figures appear above the tower and management controls below.
@@ -2234,6 +2387,8 @@ VERTICAL cuts away the facade of a skyscraper so players can inspect several flo
 **Ending**　Move from action into aftermath. Open the ledger to reconcile the cost, first rent and balance. Bring back warm windows on a new floor as an orientation cue. Hold briefly so the viewer can reconstruct what happened. For a loop design a natural return path and check velocity and direction across the join.
 
 </details>
+
+<a name="video-68"></a>
 
 ## 68 · Wings in Monochrome
 
@@ -2268,6 +2423,8 @@ These wings use only black and white. Dense points of light gather in the middle
 
 </details>
 
+<a name="video-69"></a>
+
 ## 69 · Eight Web Design Experiments
 
 Eight web experiments appear in a two-row gallery. A sailing ship, abstract light trails, oversized type, a pixel game and a perfume presentation sit side by side. Each thumbnail takes a distinct approach to color, typography and composition.
@@ -2300,6 +2457,8 @@ Eight web experiments appear in a two-row gallery. A sailing ship, abstract ligh
 **Ending**　End on this image. Open the last study and return to the same focus and scroll position. Echo the initial view of the first sailing thumbnail while preserving the consequences of the action. Hold the framing once motion resolves and leave time to read the result. Keep edges clean without added slogans or end logos.
 
 </details>
+
+<a name="video-70"></a>
 
 ## 70 · Iced Americano · A Commercial in Code
 
@@ -2334,6 +2493,8 @@ A commercial coded for an iced Americano puts two ice cubes against a dark brown
 
 </details>
 
+<a name="video-71"></a>
+
 ## 71 · Future City on a Rainy Night
 
 Rain has soaked the street in this futuristic city. Warm shop windows sit below red and blue neon signs reflected on the pavement. Follow those reflections toward the distance to find walkways spanning the buildings.
@@ -2366,6 +2527,8 @@ Rain has soaked the street in this futuristic city. Warm shop windows sit below 
 **Ending**　Show the consequence clearly. Water fills the tracks after the cart passes and the reflected walkway reconnects. Reduce secondary movement to one relevant detail and check orientation against the original view of a walkway above the street. Compose the last frame as a standalone preview and never cut halfway through an action.
 
 </details>
+
+<a name="video-72"></a>
 
 ## 72 · Night Drive · Blender
 
@@ -2400,6 +2563,8 @@ A low front-quarter angle frames a nighttime drive in Blender. Four round headli
 
 </details>
 
+<a name="video-73"></a>
+
 ## 73 · The Old Summer Palace · Blender
 
 This Blender reconstruction of the Old Summer Palace looks across the water from lotus height. Flowers overlap a stone bridge, and a central arch frames a red building on the far bank. The successive layers reveal the depth of the garden.
@@ -2432,6 +2597,8 @@ This Blender reconstruction of the Old Summer Palace looks across the water from
 **Ending**　End on this image. A petal crosses the bridge shadow as the eaves align with their reflection. Echo the initial view of lotus petals by a pond while preserving the consequences of the action. Hold the framing once motion resolves and leave time to read the result. Keep edges clean without added slogans or end logos.
 
 </details>
+
+<a name="video-74"></a>
 
 ## 74 · Bullet Time · A Three.js Reconstruction
 
@@ -2466,6 +2633,8 @@ A Three.js bullet-time reconstruction centers on a figure leaning backward. A re
 
 </details>
 
+<a name="video-75"></a>
+
 ## 75 · Spacecraft in Three.js and WebGL2
 
 This Three.js and WebGL2 short looks forward from behind a spacecraft. Twin blue exhaust trails extend past detailed engine housings and wings. Dense metal structures ahead give a sense of how close the craft is flying to a larger installation.
@@ -2498,6 +2667,8 @@ This Three.js and WebGL2 short looks forward from behind a spacecraft. Twin blue
 **Ending**　Show the consequence clearly. Dim the engines and coast into a bright docking bay. Reduce secondary movement to one relevant detail and check orientation against the original view of a circular orbital gateway. Compose the last frame as a standalone preview and never cut halfway through an action.
 
 </details>
+
+<a name="video-76"></a>
 
 ## 76 · Miss My Train · A Song by Astra
 
@@ -2532,6 +2703,8 @@ Miss My Train sets the song title against a huge setting sun. A train with illum
 
 </details>
 
+<a name="video-77"></a>
+
 ## 77 · Mecha Battle · A Code Animation
 
 This coded mecha battle opens up the detail of a robot’s face in close-up. Cyan eyes glow between white armor panels beneath gold fins. Reflections and dark seams reveal how the pieces of the face fit together.
@@ -2564,6 +2737,8 @@ This coded mecha battle opens up the detail of a robot’s face in close-up. Cya
 **Ending**　End on this image. The ball enters a scoring hoop and the robots retract their hands and bow. Echo the initial view of panel seams on a white robot mask while preserving the consequences of the action. Hold the framing once motion resolves and leave time to read the result. Keep edges clean without added slogans or end logos.
 
 </details>
+
+<a name="video-78"></a>
 
 ## 78 · Rose Window · A Town in the Light
 
@@ -2598,6 +2773,8 @@ Rose Window looks down on a riverside town. Bridges link rows of steep-roofed ho
 
 </details>
 
+<a name="video-79"></a>
+
 ## 79 · Pinball City
 
 A giant glass marble sits in a neon street in Pinball City. Curved bands of light reflect from its surface while the buildings behind it appear distorted through the glass. Tiny pedestrians and vehicles establish its enormous size.
@@ -2630,6 +2807,8 @@ A giant glass marble sits in a neon street in Pinball City. Curved bands of ligh
 **Ending**　Move from action into aftermath. The marble rests in a socket and distorted lamps become still. Bring back inverted pink lights inside glass as an orientation cue. Hold briefly so the viewer can reconstruct what happened. For a loop design a natural return path and check velocity and direction across the join.
 
 </details>
+
+<a name="video-80"></a>
 
 ## 80 · Dreamcast-Era Streets · Three.js
 
@@ -2670,6 +2849,8 @@ This Three.js walk evokes Dreamcast-era games. From behind the character, the vi
 
 <a name="set-81"></a>
 
+<a name="video-81"></a>
+
 ## 81 · Tall Ship on a Stormy Sea
 
 A tall ship crosses rough water at night. Heavy clouds almost merge with the waves, leaving the sails barely visible. A few warm cabin lights mark the position of the hull in the blue darkness.
@@ -2702,6 +2883,8 @@ A tall ship crosses rough water at night. Heavy clouds almost merge with the wav
 **Ending**　Move from action into aftermath. The ship descends into a trough and deck lamps return through mist. Bring back faint yellow cabin windows as an orientation cue. Hold briefly so the viewer can reconstruct what happened. For a loop design a natural return path and check velocity and direction across the join.
 
 </details>
+
+<a name="video-82"></a>
 
 ## 82 · A Waterfall Made of Dots
 
@@ -2736,6 +2919,8 @@ A field of dots depicts a waterfall dropping from a high cliff. Sunset catches t
 
 </details>
 
+<a name="video-83"></a>
+
 ## 83 · A Tree-Lined Neighborhood · Blender
 
 This Blender scene looks down through the treetops onto a winding residential road. Foliage hides parts of the roofs and casts shadows over the pavement. Beyond the cars and trees, hills rise behind the neighborhood.
@@ -2768,6 +2953,8 @@ This Blender scene looks down through the treetops onto a winding residential ro
 **Ending**　Move from action into aftermath. The car stops at a fork and the camera clears the trees to reveal the roofs. Bring back dappled road shadows as an orientation cue. Hold briefly so the viewer can reconstruct what happened. For a loop design a natural return path and check velocity and direction across the join.
 
 </details>
+
+<a name="video-84"></a>
 
 ## 84 · Character Rigging and Walk Cycles
 
@@ -2802,6 +2989,8 @@ Four characters appear side by side in this rigging and walk-cycle study. Clothi
 
 </details>
 
+<a name="video-85"></a>
+
 ## 85 · Snow on West Lake
 
 A covered boat with warm lights passes a stone bridge on snowy West Lake. A red umbrella stands out on the bridge. Red blossoms in the foreground and a snow-covered pavilion beyond frame the cool blue water.
@@ -2834,6 +3023,8 @@ A covered boat with warm lights passes a stone bridge on snowy West Lake. A red 
 **Ending**　End on this image. Ripples carry the lantern color to shore after the stern passes. Echo the initial view of a red plum blossom while preserving the consequences of the action. Hold the framing once motion resolves and leave time to read the result. Keep edges clean without added slogans or end logos.
 
 </details>
+
+<a name="video-86"></a>
 
 ## 86 · Storm from Orbit · Three.js
 
@@ -2868,6 +3059,8 @@ This Three.js scene looks down from orbit. White cloud bands spiral into a disti
 
 </details>
 
+<a name="video-87"></a>
+
 ## 87 · Chongqing · A City on a Rubik’s Cube
 
 Chongqing at night fits inside a Rubik’s Cube. Each tier contains illuminated buildings, storefronts and roads, with skyscrapers rising from the top. The stacked rows echo the changes in elevation across the hillside city.
@@ -2900,6 +3093,8 @@ Chongqing at night fits inside a Rubik’s Cube. Each tier contains illuminated 
 **Ending**　Move from action into aftermath. A minibus climbs from the bottom to a rooftop lookout. Bring back warm traffic lights on ramps as an orientation cue. Hold briefly so the viewer can reconstruct what happened. For a loop design a natural return path and check velocity and direction across the join.
 
 </details>
+
+<a name="video-88"></a>
 
 ## 88 · A Coastal Golf Course
 
@@ -2934,6 +3129,8 @@ A coastal golf game puts the tee beside a cliff. A lighthouse across the inlet a
 
 </details>
 
+<a name="video-89"></a>
+
 ## 89 · An Astronaut at the Edge of a Black Hole
 
 An astronaut in yellow hovers above a platform with a turquoise glow underfoot. A bright ring outlines the black hole ahead, beside a broad sweep of luminous matter. Cables along the platform draw the eye into the sky.
@@ -2966,6 +3163,8 @@ An astronaut in yellow hovers above a platform with a turquoise glow underfoot. 
 **Ending**　Show the consequence clearly. The tether straightens and the astronaut catches the rail while the ring stays distant. Reduce secondary movement to one relevant detail and check orientation against the original view of a distant black hole ring. Compose the last frame as a standalone preview and never cut halfway through an action.
 
 </details>
+
+<a name="video-90"></a>
 
 ## 90 · Bell Below · Underwater Boss Battles
 
@@ -3000,6 +3199,8 @@ Bell Below stages an underwater boss encounter in side-view pixel art. A diver f
 
 </details>
 
+<a name="video-91"></a>
+
 ## 91 · A City Sandbox in Rust
 
 A city sandbox written in Rust follows a character from behind. Parked cars line the street and puddles reflect trees and sky. A small map connects the street-level view to the wider city layout.
@@ -3032,6 +3233,8 @@ A city sandbox written in Rust follows a character from behind. Parked cars line
 **Ending**　Show the consequence clearly. Return to the start and find a moved box in its new position to show persistence. Reduce secondary movement to one relevant detail and check orientation against the original view of a bus stop at the end of the block. Compose the last frame as a standalone preview and never cut halfway through an action.
 
 </details>
+
+<a name="video-92"></a>
 
 ## 92 · An Alien Landscape in Bryce
 
@@ -3066,6 +3269,8 @@ A metal ring floats over still water in this alien landscape made with Bryce. Sp
 
 </details>
 
+<a name="video-93"></a>
+
 ## 93 · Higgsfield · A Corridor in the Dark
 
 A circular fisheye view looks down a dim corridor in this Higgsfield video. Graffiti, exposed pipes and ceiling lights bend around the edge of the frame. A figure is barely visible where the light falls away.
@@ -3098,6 +3303,8 @@ A circular fisheye view looks down a dim corridor in this Higgsfield video. Graf
 **Ending**　Show the consequence clearly. Warm light reveals a red scarf before the figure steps inside and closes the door. Reduce secondary movement to one relevant detail and check orientation against the original view of a half-open door at the corridor end. Compose the last frame as a standalone preview and never cut halfway through an action.
 
 </details>
+
+<a name="video-94"></a>
 
 ## 94 · The Siege of Carthage
 
@@ -3132,6 +3339,8 @@ The Siege of Carthage takes an aerial view of the fleet and port. Rows of ships 
 
 </details>
 
+<a name="video-95"></a>
+
 ## 95 · Pixel Slices · Porsche 930
 
 A red Porsche 930 separates into pixel slices above the road. Doors, roof and side panels spread outward while the wheels remain below. The silhouette stays recognizable even with gaps between the parts.
@@ -3164,6 +3373,8 @@ A red Porsche 930 separates into pixel slices above the road. Doors, roof and si
 **Ending**　Move from action into aftermath. Reverse the assembly until the highlight across the paint is continuous. Bring back a highlight under the red door as an orientation cue. Hold briefly so the viewer can reconstruct what happened. For a loop design a natural return path and check velocity and direction across the join.
 
 </details>
+
+<a name="video-96"></a>
 
 ## 96 · A Ray-Traced Ruin in Three.js
 
@@ -3198,6 +3409,8 @@ A nearly monochrome Three.js scene uses ray tracing to depict ruins. Broken pill
 
 </details>
 
+<a name="video-97"></a>
+
 ## 97 · The Liquid Silver Harp
 
 Drops of liquid silver play this harp. One drop fills most of the cover, its curved surface reflecting the metal frame and a swirling pattern of light. Straight strings cross the dark background around it.
@@ -3230,6 +3443,8 @@ Drops of liquid silver play this harp. One drop fills most of the cover, its cur
 **Ending**　Show the consequence clearly. The last bead rests by the soundboard and reflects the still strings. Reduce secondary movement to one relevant detail and check orientation against the original view of a curved harp frame. Compose the last frame as a standalone preview and never cut halfway through an action.
 
 </details>
+
+<a name="video-98"></a>
 
 ## 98 · 74 Sleds on a Snowy Mountain · Three.js
 
@@ -3264,6 +3479,8 @@ Seventy-four sleds line up behind a starting line in Three.js. Rows of colored h
 
 </details>
 
+<a name="video-99"></a>
+
 ## 99 · A Canoe in a Thunderstorm · Three.js
 
 A lone paddler in a yellow raincoat rides out a storm in Three.js. A small lamp casts warm light across the waves as rain obscures the hills. At water level, nearby crests rise almost as high as the canoe’s rim.
@@ -3297,6 +3514,8 @@ A lone paddler in a yellow raincoat rides out a storm in Three.js. A small lamp 
 
 </details>
 
+<a name="video-100"></a>
+
 ## 100 · Track Lab · Mountain Racing
 
 Track Lab places the camera just above the rear of a car on a mountain circuit. Other cars line up near the starting gantry and green arrows mark the route. A course map and speed readout keep the next turn and current pace in view.
@@ -3329,3 +3548,7 @@ Track Lab places the camera just above the rear of a car on a mountain circuit. 
 **Ending**　Move from action into aftermath. Show the measured lap time at the line while staying behind the same car. Bring back green guide arrows on the asphalt as an orientation cue. Hold briefly so the viewer can reconstruct what happened. For a loop design a natural return path and check velocity and direction across the join.
 
 </details>
+
+---
+
+**Volume 1**　·　[101–200 →](volumes/02.en.md)
