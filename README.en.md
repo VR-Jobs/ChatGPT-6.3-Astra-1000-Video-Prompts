@@ -97,6 +97,10 @@ Get the controls working before refining bark and leaves.
 Run these checks and report what passed and what remains unverified.
 ```
 
+**Give the image a pass/fail test.** In [project 9, Neon Highway](#video-9), the blue trails should glow while the red turn signs stay legible. Raise the strength in the [bloom comparison on Three.js Space](https://threejs.space/technique/post-processing/#ft-lab), then click **Show original** to see which details disappear. Use the [selective bloom example](https://threejs.space/work/ex-edu-d3952eca752923cd7c) to refine the prompt.
+
+> Freeze the frame just before the bend. Render it twice, with bloom on and off. Only the blue trails and yellow roadside lights should cast a halo. I should be able to tell which way the red arrow points in both frames.
+
 ### Revise the first result
 
 | Problem | Try adding this instruction |
