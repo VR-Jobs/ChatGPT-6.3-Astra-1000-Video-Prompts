@@ -92,6 +92,8 @@
 先跑通操作，再打磨树皮和叶片。请实际执行上述测试，说明通过项和未验证项。
 ```
 
+**不想从空文件夹开始？** 可以在 [MANI Engine](https://maniengine.com/Engine/vibe-coding) 里用一句话生成 three.js 场景，再选中物体改位置、材质和灯光，最后用链接分享。免费版注册送 3,000 积分。要做会动的角色，先试试[走、跑、攻击动作怎么切换](https://maniengine.com/threejsworld/technique/character-animation/)，代码可以直接复制。（MANI Engine 由本仓库作者团队制作。）
+
 **再试一个画面验收条件。** [第 9 个项目「霓虹赛道」](#video-9)里，蓝色尾迹要发光，远处的红色箭头还得看得清。先在 Three.js Space 的[辉光对比实验](https://threejs.space/technique/post-processing/#ft-lab)里调高强度，再点 **Show original** 看暗部细节。参考[选择性辉光示例](https://threejs.space/work/ex-edu-d3952eca752923cd7c)，把下面这段加进提示词。
 
 > 在入弯前固定同一帧，分别输出开启和关闭辉光的画面。只让蓝色尾迹和黄色路灯产生光晕。两张图里都要能一眼看清红色箭头指向哪边。
